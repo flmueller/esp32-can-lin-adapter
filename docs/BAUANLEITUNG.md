@@ -1,5 +1,7 @@
 # ESP32-CAN/LIN-Adapter: Bauanleitung
 
+(English: [BUILD.md](BUILD.md))
+
 Ein USB-Adapter für **CAN** (klassisch, 25 kbit/s bis 1 Mbit/s) und **LIN** (Master oder Slave,
 1000 bis 20000 Baud), aufgebaut aus einem ESP32-DevKit und zwei fertigen Transceiver-Modulen. CAN
 und LIN liegen auf einem DE9-Stecker mit der Belegung des PEAK PCAN-USB Pro FD. Er arbeitet direkt
@@ -118,7 +120,7 @@ Beim klassischen ESP32 nicht benutzen: GPIO 0, 2, 5, 12, 15 (Strapping), 6–11 
 
 In XCP-Ray als CAN- und als LIN-Kanal `slcan:/dev/ttyUSB0` wählen (Windows `slcan:COM5`). Beide
 Busse laufen gleichzeitig über die eine USB-Verbindung, mit den µs-Zeitstempeln des Adapters auf
-einer Zeitachse. Näheres im Handbuch von XCP-Ray, Abschnitt „ESP32 CAN/LIN adapter“.
+einer Zeitachse. Näheres im Handbuch von XCP-Ray, Abschnitt „ESP32 CAN/LIN adapter“. Ab XCP-Ray 0.51.
 
 Andere Programme (nur CAN): `sudo slcand -o -c -s6 -S 921600 /dev/ttyUSB0 slcan0` und
 `sudo ip link set slcan0 up` für SocketCAN; python-can mit `interface="slcan"`,

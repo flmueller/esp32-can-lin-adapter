@@ -9,8 +9,9 @@ CAN.
 ![Schematic](hardware/schematic.png)
 
 Schematic as PDF: [hardware/esp32_can_lin_adapter.pdf](hardware/esp32_can_lin_adapter.pdf), KiCad 7
-project in [hardware/kicad](hardware/kicad). Build guide (German) with wiring, pitfalls and tests:
-[docs/BAUANLEITUNG.md](docs/BAUANLEITUNG.md). Host protocol: [docs/PROTOCOL.md](docs/PROTOCOL.md).
+project in [hardware/kicad](hardware/kicad). Build guide with wiring, pitfalls and tests:
+[docs/BUILD.md](docs/BUILD.md) (Deutsch: [docs/BAUANLEITUNG.md](docs/BAUANLEITUNG.md)). Host
+protocol: [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
 > Build it at your own risk. The adapter is meant for the lab, development and diagnostics, not
 > for permanent installation in a vehicle. It has no galvanic isolation: PC and bus share ground.
@@ -74,7 +75,7 @@ GPIO17/18/16 for LIN TX/RX/SLP; the modules are wired the same way.
 
 Pick the channel `slcan:/dev/ttyUSB0` (Windows `slcan:COM5`) for CAN and for LIN: both buses run
 over the one USB link, with the adapter's microsecond time stamps on one time axis. See the
-section "ESP32 CAN/LIN adapter" of the XCP-Ray manual.
+section "ESP32 CAN/LIN adapter" of the XCP-Ray manual (XCP-Ray 0.51 or newer).
 
 Other tools (CAN only): `sudo slcand -o -c -s6 -S 921600 /dev/ttyUSB0 slcan0` for SocketCAN,
 python-can with `interface="slcan", channel="/dev/ttyUSB0", tty_baudrate=921600`.
