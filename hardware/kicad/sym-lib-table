@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "canlin_modules")(type "KiCad")(uri "${KIPRJMOD}/canlin_modules.kicad_sym")(options "")(descr "Modules of the ESP32 CAN/LIN adapter"))
+)

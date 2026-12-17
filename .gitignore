@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+__pycache__/
+# KiCad: lock files, backups, local view settings
+*.lck
+*-backups/
+*.kicad_prl
+fp-info-cache
